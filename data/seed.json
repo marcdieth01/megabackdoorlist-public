@@ -1,0 +1,799 @@
+[
+ {
+  "slug": "covington-burling",
+  "name": "Covington & Burling",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) says employees other than partners may make voluntary taxable contributions, and that the plan allows converting tax-deferred accounts to Roth. The filing does not say after-tax money can be converted or that conversion is automatic; automatic conversion to Roth 401(k) is an employee report.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, with automatic conversion to Roth 401(k)."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/15/20261015090653NAL0008575936003.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "cravath-swaine-moore",
+  "name": "Cravath, Swaine & Moore",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Official: associates may make voluntary after-tax contributions up to the annual $70,000 limit (2025). The filing does not describe conversion; the automatic-conversion detail is an employee report.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, automatic conversion to Roth 401(k) after one manual conversion."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/09/14/20260914100153NAL0001582403001.pdf",
+    "label": "Senior Attorneys and Associates plan notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "gibson-dunn",
+  "name": "Gibson Dunn",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Reportedly yes. Plan filing (plan year 2025): after-tax contributions of up to 10% of pay per payroll period since Jan 1, 2025; pre-tax, Roth and after-tax together capped at 50% of pay. Automatic in-plan conversion to Roth 401(k) is an employee report (Reddit, 2023-2024); the filing does not describe conversion.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, after-tax up to 5% of pay, with automatic conversion to Roth 401(k)."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/14/20261014145331NAL0007116224001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "king-spalding",
+  "name": "King & Spalding",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Official: plan filing (plan year 2025) says the plan allows after-tax contributions. Roth conversion method not stated. The earlier employee report was dated 2021.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes (noted as current as of 2021). Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/07/29/20260729172833NAL0025730656001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2025/11/03/20251103085501NAL0005451875001.pdf",
+    "label": "Plan financial statement notes, plan year 2024",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "latham-watkins",
+  "name": "Latham & Watkins",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Official: plan filing (plan year 2025) says participants may make voluntary after-tax contributions. Automatic conversion to Roth 401(k) is an employee report, not described in the filing.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, with automatic conversion to Roth 401(k)."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/07/27/20260727105149NAL0029383890002.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "mcdermott-will-emery",
+  "name": "McDermott Will & Emery",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2024) describes voluntary (after-tax) contributions of up to 75% of earnings; the plan year 2025 filing describes voluntary contributions. Neither describes a Roth conversion. The firm is now McDermott Will & Schulte (merger Aug 1, 2025).",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2025/10/14/20251014103423NAL0003646128002.pdf",
+    "label": "Plan notes, plan year 2024: voluntary (after-tax) contributions",
+    "kind": "official"
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/09/20261009105039NAL0027592545001.pdf",
+    "label": "Plan notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "paul-hastings",
+  "name": "Paul Hastings",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Reportedly yes. The firm's June 2021 plan summary describes Mega-Roth contributions: after-tax contributions automatically converted to Roth. The plan's most recent filing (plan year ending May 2025) does not mention them, so confirm it is still current.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://assets.ctfassets.net/t0ydv1wnf2mi/UVJG3ALjSwIw3nIuEsWxp/a81e971de6b39498bf4fb58a5fb94088/DC_Plan_SPD_2021.pdf",
+    "label": "Plan summary (SPD), June 2021, not rechecked against the current plan",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "paul-weiss",
+  "name": "Paul, Weiss",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "both",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) says participants may make voluntary contributions from after-tax pay, up to the $70,000 annual limit (2025). The filing does not describe conversion; automatic conversion to Roth 401(k) and Roth IRA rollovers are employee reports (frequency unclear).",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, automatic conversion to Roth 401(k); also allows an annual rollover to a Roth IRA."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/12/20261012212931NAL0003226099001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "quinn-emanuel",
+  "name": "Quinn Emanuel",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) says associates may make pre-tax, Roth and after-tax contributions of up to 60% of eligible compensation. The filing does not describe conversion; automatic in-plan conversion is an employee report.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes, with automatic conversion to Roth 401(k)."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/14/20261014155248NAL0007128626001.pdf",
+    "label": "Associates 401(k) plan notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "sidley-austin",
+  "name": "Sidley Austin",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "unclear",
+  "conversion": "unknown",
+  "notes": "User-reported, conflicting: the original poster got conflicting answers the prior year, then a yes as of 10/18/25. Conversion method not stated. Official: the plan filing (plan year 2025) says after-tax salary deferrals have been allowed since Apr 1, 2024 for participants not eligible for the firm's mandatory contributions, and after-tax balances can be withdrawn at any time. The filing does not say whether those can be converted to Roth.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported, conflicting: the original poster got conflicting answers the prior year, then a yes as of 10/18/25. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/15/20261015154758NAL0004300915001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   },
+   {
+    "url": "https://www.sidley.com/en/careers/business-professionals-north-america",
+    "label": "Firm careers page, undated",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "simpson-thacher",
+  "name": "Simpson Thacher",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) lists post-tax contributions as a contribution type for associates, counsel and senior counsel, separate from Roth 401(k). Conversion method not stated.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/14/20261014183239NAL0007574560001.pdf",
+    "label": "Associates plan notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "skadden",
+  "name": "Skadden",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) says participants may make traditional after-tax contributions; pre-tax, Roth 401(k) and after-tax together are capped at 75% of eligible pay. Conversion method not stated.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/08/20261008130634NAL0026524065001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "wachtell-lipton-rosen-katz",
+  "name": "Wachtell, Lipton, Rosen & Katz",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "User-reported: yes. Conversion method not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2025/11/18/20251118152155NAL0002694801001.pdf",
+    "label": "Plan notes, plan year ended Mar 2025: voluntary non-deductible contributions; non-partner attorneys eligible only if designated",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "wilmerhale",
+  "name": "WilmerHale",
+  "industry": "Law",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "unknown",
+  "notes": "Reportedly yes. Official: plan filing (plan year 2025) says non-partner participants may make voluntary after-tax contributions and convert them to Roth through the plan's in-plan Roth conversion feature. The filing does not say the conversion is automatic.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: yes. Conversion method not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/08/07/20260807141417NAL0005377568001.pdf",
+    "label": "Plan financial statement notes, plan year 2025",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "baker-botts",
+  "name": "Baker Botts",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "in_plan",
+  "notes": "Reportedly no (user-reported). Plan filings show an in-plan Roth conversion but do not mention after-tax contributions.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/01/20261001140932NAL0022028928002.pdf",
+    "label": "Plan notes, plan year 2025: before-tax and Roth 401(k); in-plan Roth conversion; no mention of after-tax",
+    "kind": "official"
+   },
+   {
+    "url": "https://presents.voya.com/Content/Delivers/bakerbotts/preview/media/voya-in-plan-roth-converstion-qa-active-52846328-3-final.pdf",
+    "label": "In-plan Roth conversion FAQ, Sept 2020",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "debevoise-plimpton",
+  "name": "Debevoise & Plimpton",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "Reportedly no (unconfirmed employee report). Rechecked 2026-12-04: firm benefits page and plan filing do not mention after-tax contributions, so we could not confirm or rule it out.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "jones-day",
+  "name": "Jones Day",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "Reportedly no (unconfirmed employee report). Rechecked 2026-12-04: plan filing describes Roth contributions only and does not mention non-Roth after-tax contributions, so we could not confirm or rule it out.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "k-l-gates",
+  "name": "K&L Gates",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "kirkland-ellis",
+  "name": "Kirkland & Ellis",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "Reportedly no (unconfirmed employee report). Rechecked 2026-12-04: no plan document found that confirms or rules out after-tax contributions.",
+  "last_verified": "2026-12-04",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   },
+   {
+    "url": "https://www.kirkland.com/careers/attorney-benefits",
+    "label": "Firm benefits page: lists pre-tax and Roth, silent on after-tax",
+    "kind": "official"
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/09/20261009132647NAL0031756240001.pdf",
+    "label": "Plan notes, plan year 2025: pre-tax and Roth, silent on after-tax",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "morgan-lewis",
+  "name": "Morgan Lewis",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "orrick",
+  "name": "Orrick",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "Reportedly no (unconfirmed employee report). Rechecked 2026-12-10: plan filing describes pre-tax and Roth contributions only and does not mention non-Roth after-tax contributions, so we could not confirm or rule it out.",
+  "last_verified": "2026-12-10",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   },
+   {
+    "url": "https://efast2-filings-public.s3.amazonaws.com/prd/2026/10/08/20261008145044NAL0034005811001.pdf",
+    "label": "Plan notes, plan year 2025: pre-tax and Roth; silent on non-Roth after-tax",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "perkins-coie",
+  "name": "Perkins Coie",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "proskauer",
+  "name": "Proskauer",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "vinson-elkins",
+  "name": "Vinson & Elkins",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "weil-gotshal-manges",
+  "name": "Weil, Gotshal & Manges",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "wilson-sonsini",
+  "name": "Wilson Sonsini",
+  "industry": "Law",
+  "after_tax": "unknown",
+  "mbdr": "no",
+  "conversion": "not_available",
+  "notes": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated.",
+  "last_verified": "2025-10-18",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/biglaw/comments/1o9zrfb/update_to_last_years_mega_backdoor_roth_list/",
+    "label": "Reddit r/biglaw thread: \"Update to last year's mega backdoor Roth list?\"",
+    "kind": "user_reported",
+    "note": "User-reported: does not offer the mega backdoor Roth. Whether after-tax contributions exist at all was not stated."
+   }
+  ]
+ },
+ {
+  "slug": "microsoft",
+  "name": "Microsoft",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "both",
+  "notes": "Official benefits page: after-tax balances can be converted to Roth inside the plan, and current employees can do an out-of-plan conversion of after-tax and rollover balances to a Roth IRA. Daily automatic in-plan conversion of new after-tax contributions can be set up at Fidelity NetBenefits.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://usbenefits.microsoft.com/us/en/rothconversions.html",
+    "label": "Microsoft US Benefits: Roth Conversions",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "nvidia",
+  "name": "NVIDIA",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Official benefits page: after-tax contributions of up to $36,000 in 2026 on top of pre-tax/Roth, not matched; pre-tax or after-tax savings can be converted to Roth within the plan.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.nvidia.com/en-us/benefits/money/401k/",
+    "label": "NVIDIA Benefits: 401(k) Retirement Plan",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "boeing",
+  "name": "Boeing",
+  "industry": "Aerospace & defense",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "SPD: after-tax contributions from base pay; contributions spill over to after-tax once the pre-tax/Roth limit is hit; in-plan Roth conversion of non-Roth balances is allowed. An advisor guide says automatic Roth conversions can be set up for recurring after-tax contributions.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://speea.org/wp-content/uploads/2026/01/2023_401k_SPD.pdf",
+    "label": "The Boeing Company 401(k) Retirement Plan SPD (hosted by SPEEA)",
+    "kind": "official"
+   },
+   {
+    "url": "https://www.truewealthfp.com/insights/boeing-vip-complete-guide",
+    "label": "TrueWealth Financial Partners: Boeing VIP guide",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "aecom",
+  "name": "AECOM",
+  "industry": "Engineering & construction",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "SPD: traditional after-tax contributions of 1% to 75% of eligible pay; in-plan Roth conversion of vested non-Roth money, including after-tax contributions. Recordkeeper is Merrill.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://benefits.aecom.com/wp-content/uploads/documents/US/rsp/rsp_spd.pdf",
+    "label": "AECOM Retirement & Savings Plan SPD",
+    "kind": "official"
+   }
+  ]
+ },
+ {
+  "slug": "google-alphabet",
+  "name": "Google (Alphabet)",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "both",
+  "notes": "Advisor guides: after-tax contributions beyond the regular limit (Google starts them once the regular limit is hit), convertible to Roth inside the plan automatically or manually, or rolled out to a Roth IRA. Recordkeeper is Vanguard.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://thesimplemoney.com/employers/google/401k-match-and-mega-backdoor-roth",
+    "label": "Simple Money: Google 401(k) match and mega backdoor Roth",
+    "kind": "third_party"
+   },
+   {
+    "url": "https://www.truewealthfp.com/insights/the-complete-guide-to-your-google-401k-plan-2026",
+    "label": "TrueWealth Financial Partners: Google 401(k) guide 2026",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "meta",
+  "name": "Meta",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guide: after-tax contributions beyond the regular limit, with automatic Roth conversion at Fidelity. Both the after-tax contributions and the conversion have to be turned on by the employee.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://thesimplemoney.com/employers/meta/401k-match-and-mega-backdoor-roth",
+    "label": "Simple Money: Meta 401(k) match and mega backdoor Roth",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guide citing Salesforce's benefits page: after-tax contributions are not matched; the plan offers an after-tax Roth conversion option. Recordkeeper is Fidelity.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.progresswealthmanagement.com/salesforce-employee-benefits/",
+    "label": "Progress Wealth Management: Salesforce employee benefits",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "intel",
+  "name": "Intel",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guides citing Intel filings and its retirement module: pre-tax, Roth and after-tax (non-Roth) contributions up to 50% of eligible pay; after-tax is not matched; in-plan Roth conversion is available. Recordkeeper is Fidelity.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.progresswealthmanagement.com/intel-employee-benefits/",
+    "label": "Progress Wealth Management: Intel employee benefits",
+    "kind": "third_party"
+   },
+   {
+    "url": "https://oswegolegacypartners.com/library/intel-401k-decision",
+    "label": "Oswego Legacy Partners: The Intel 401(k) decision",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "lockheed-martin",
+  "name": "Lockheed Martin",
+  "industry": "Aerospace & defense",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guide: the plan allows after-tax contributions and one in-plan Roth conversion per calendar year.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://7saturdaysfinancial.com/lockheed-401k/",
+    "label": "7 Saturdays Financial: Lockheed Martin 401(k)",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "wells-fargo",
+  "name": "Wells Fargo",
+  "industry": "Banking",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guide: starting in 2026, after-tax (non-Roth) contributions of up to $10,000 a year, not matched, plus in-plan Roth conversions.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.calamitawealth.com/wells-fargo-employee-benefits-guide/",
+    "label": "Calamita Wealth: Wells Fargo employee benefits 2026 guide",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "amazon",
+  "name": "Amazon",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor guide: the plan allows after-tax contributions and in-plan conversions.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.consiliowealth.com/insights/401k-amazon-wealth-strategy",
+    "label": "Consilio Wealth Advisors: Amazon 401(k)",
+    "kind": "third_party"
+   }
+  ]
+ },
+ {
+  "slug": "ibm",
+  "name": "IBM",
+  "industry": "Technology",
+  "after_tax": "yes",
+  "mbdr": "yes",
+  "conversion": "in_plan",
+  "notes": "Advisor page: pre-tax, Roth and after-tax contributions; automatic in-plan conversion of after-tax contributions to Roth.",
+  "last_verified": "2026-11-16",
+  "sources": [
+   {
+    "url": "https://www.hilltopwealthadvisors.com/ibm-executive-advantage",
+    "label": "Hilltop Wealth Advisors: IBM Executive Advantage",
+    "kind": "third_party"
+   }
+  ]
+ }
+]
